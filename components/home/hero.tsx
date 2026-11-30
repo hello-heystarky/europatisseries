@@ -9,7 +9,7 @@ const SLIDES = [
   { name: "Le Croissant", img: "/images/hero/croissant-trio.webp", alt: "Butter, almond and chocolate hazelnut croissants on pastel blue", tab: "viennoiserie" },
   { name: "Éclairs", img: "/images/hero/eclairs-arrangement.webp", alt: "Coconut and chocolate éclairs on pastel blue", tab: "cakes" },
     { name: "Baguettes", img: "/images/hero/baguettes.webp", alt: "Baguette sandwiches with egg, tomato, ham and cornichons", tab: "baguettes" },
-  { name: "Grab & Go", img: "/images/hero/grab-go.jpg", alt: "A golden steak pie", tab: "pies" },
+  { name: "Grab & Go", img: "/images/hero/grab-go.webp", alt: "Takeaway pastries, sandwiches, quiche and cakes in Euro packaging", tab: "pies" },
 ];
 
 const SWIPE_PX = 40;
