@@ -17,7 +17,7 @@ const SHOP = "https://vibe.filesafe.space/1782359074813107391/attachments/982a14
 const CAKE = "https://vibe.filesafe.space/1782359074813107391/attachments/10a71050-16bc-405f-af35-634769e62040.jpg";
 
 // Our Craft imagery + copy (merged in from the former /our-craft page).
-const CRAFT_CROISSANT = "/images/hero/croissant.jpg";
+const CRAFT_CROISSANT = "/images/products/cardamom-bun.webp";
 const CRAFT_ECLAIRS = "/images/products/pain-au-chocolat.webp";
 const CRAFT_CRUMB = "/images/products/morning-bun.webp";
 const CRAFT_FLATLAY = "/images/catering/croissant-flatlay.jpg";
@@ -89,7 +89,7 @@ export default async function AboutPage() {
         </AnimatedSection>
       </section>
 
-      <Split img={CRAFT_CROISSANT} alt="Golden butter croissants" eyebrow="The butter · France" title="Lescure 84% AOP">
+      <Split img={CRAFT_CROISSANT} alt="A cardamom bun beside a pack of Lescure butter" eyebrow="The butter · France" title="Lescure 84% AOP">
         <p>
           Crafted in France since 1884 and trusted by many of the world&apos;s leading pâtisseries, Lescure&apos;s AOP
           certification guarantees authentic French origin and traditional methods. At 84% butterfat — less water, more

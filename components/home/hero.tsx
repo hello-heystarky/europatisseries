@@ -7,7 +7,7 @@ import { selectShopTab } from "./shop-events";
 const SLIDES = [
   { name: "Artisan Cakes", img: "/images/hero/artisan-cakes.webp", alt: "Slices of cheesecake and cake topped with berries", tab: "cakes" },
   { name: "Le Croissant", img: "/images/hero/croissant-trio.webp", alt: "Butter, almond and chocolate hazelnut croissants on pastel blue", tab: "viennoiserie" },
-  { name: "Éclairs", img: "/images/hero/eclairs.jpg", alt: "A row of éclairs", tab: "cakes" },
+  { name: "Éclairs", img: "/images/hero/eclairs-arrangement.webp", alt: "Coconut and chocolate éclairs on pastel blue", tab: "cakes" },
     { name: "Baguettes", img: "/images/hero/baguettes.webp", alt: "Baguette sandwiches with egg, tomato, ham and cornichons", tab: "baguettes" },
   { name: "Grab & Go", img: "/images/hero/grab-go.jpg", alt: "A golden steak pie", tab: "pies" },
 ];
