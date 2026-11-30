@@ -15,7 +15,6 @@ export const metadata: Metadata = {
 
 const SHOP = "https://vibe.filesafe.space/1782359074813107391/attachments/982a14ae-934a-417e-828f-386be0dadded.png";
 const CAKE = "https://vibe.filesafe.space/1782359074813107391/attachments/10a71050-16bc-405f-af35-634769e62040.jpg";
-const CROISSANTS = "https://vibe.filesafe.space/1782359074813107391/attachments/892503fb-424e-4d41-9419-88f00f047ebb.png";
 
 // Our Craft imagery + copy (merged in from the former /our-craft page).
 const CRAFT_CROISSANT = "/images/hero/croissant.jpg";
@@ -59,7 +58,7 @@ export default async function AboutPage() {
 
   return (
     <div className="bg-white">
-      <PhotoHero img={CROISSANTS} alt="Freshly baked croissants" eyebrow="Euro Patisserie · Armadale" title="Our Story" />
+      <PhotoHero img="/images/hero/artisan-cakes.webp" alt="Slices of cheesecake and cake topped with berries" eyebrow="Euro Patisserie · Armadale" title="Our Story" />
 
       {/* Intro */}
       <AnimatedSection className="mx-auto max-w-[760px] px-6 py-20 text-center md:py-28">

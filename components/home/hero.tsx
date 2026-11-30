@@ -6,7 +6,7 @@ import { selectShopTab } from "./shop-events";
 /** Hero slides — each collection name links to its tab in the shop below. */
 const SLIDES = [
   { name: "Artisan Cakes", img: "/images/hero/artisan-cakes.webp", alt: "Slices of cheesecake and cake topped with berries", tab: "cakes" },
-  { name: "Le Croissant", img: "/images/hero/croissant.jpg", alt: "Croissants fresh from the oven", tab: "viennoiserie" },
+  { name: "Le Croissant", img: "/images/hero/croissant-trio.webp", alt: "Butter, almond and chocolate hazelnut croissants on pastel blue", tab: "viennoiserie" },
   { name: "Éclairs", img: "/images/hero/eclairs.jpg", alt: "A row of éclairs", tab: "cakes" },
     { name: "Baguettes", img: "/images/hero/baguettes.webp", alt: "Baguette sandwiches with egg, tomato, ham and cornichons", tab: "baguettes" },
   { name: "Grab & Go", img: "/images/hero/grab-go.jpg", alt: "A golden steak pie", tab: "pies" },
