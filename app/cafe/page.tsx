@@ -19,10 +19,10 @@ const DOG =
 const DIRECTIONS = "https://maps.google.com/?q=974+High+St+Armadale+VIC+3143";
 
 const GALLERY = [
-  { src: "/images/hero/artisan-cakes.jpg", alt: "Artisan cakes on display" },
-  { src: "/images/hero/croissant.jpg", alt: "Golden butter croissants" },
-  { src: "/images/hero/grab-go.jpg", alt: "Grab-and-go pastries" },
-  { src: "/images/hero/focaccia.jpg", alt: "Fresh-baked focaccia" },
+  { src: "/images/products/croissant.webp", alt: "Butter croissant" },
+  { src: "/images/products/millefeuille.webp", alt: "Millefeuille" },
+  { src: "/images/products/berry-cheesecake.webp", alt: "Baked cheesecake topped with fresh berries" },
+  { src: "/images/products/jambon-beurre-baguette.webp", alt: "Jambon beurre baguette" },
 ];
 
 const INFO = [

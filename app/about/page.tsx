@@ -18,8 +18,8 @@ const CAKE = "https://vibe.filesafe.space/1782359074813107391/attachments/10a710
 
 // Our Craft imagery + copy (merged in from the former /our-craft page).
 const CRAFT_CROISSANT = "/images/hero/croissant.jpg";
-const CRAFT_ECLAIRS = "/images/hero/eclairs.jpg";
-const CRAFT_CRUMB = "/images/featured/croissant-close.jpg";
+const CRAFT_ECLAIRS = "/images/products/pain-au-chocolat.webp";
+const CRAFT_CRUMB = "/images/products/morning-bun.webp";
 const CRAFT_FLATLAY = "/images/catering/croissant-flatlay.jpg";
 
 const BUTTER_POINTS = [
@@ -98,7 +98,7 @@ export default async function AboutPage() {
         <Points items={BUTTER_POINTS} />
       </Split>
 
-      <Split img={CRAFT_ECLAIRS} alt="Glossy chocolate pastries" eyebrow="The chocolate · France" title="Valrhona" flip>
+      <Split img={CRAFT_ECLAIRS} alt="Pain au chocolat made with Valrhona chocolate batons" eyebrow="The chocolate · France" title="Valrhona" flip>
         <p>
           One of the world&apos;s most respected chocolate makers, trusted by leading pastry chefs for over 100 years. As a
           certified B Corporation, Valrhona is recognised for ethical sourcing, sustainability and supporting
@@ -110,7 +110,7 @@ export default async function AboutPage() {
         </p>
       </Split>
 
-      <Split img={CRAFT_CRUMB} alt="The open honeycomb crumb of a croissant" eyebrow="The flour · Australia" title="Laucke Euro T55">
+      <Split img={CRAFT_CRUMB} alt="A pastry cut open to show its layered, honeycomb crumb" eyebrow="The flour · Australia" title="Laucke Euro T55">
         <p>
           Exceptional pastries begin with exceptional flour. Milled in Australia from premium Australian wheat, Laucke Euro
           T55 is developed for authentic European viennoiserie. &ldquo;T55&rdquo; is the traditional French classification
