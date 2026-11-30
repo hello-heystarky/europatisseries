@@ -85,12 +85,12 @@ const SAMPLE_SOLD_OUT = new Set(["cruffin", "black forrest slice"]);
 
 /** Styled photos for the platters (Square only has single-item shots). */
 const PACK_PHOTOS: Record<string, string> = {
-  "savoury-lunch": "/images/catering/cocktails-salees.jpg",
+  "savoury-lunch": "/images/catering/savoury-lunch.webp",
   "hot-savoury": "/images/catering/gourmet-pie.jpg",
-  "sweet-morning-tea": "/images/catering/cocktails-sucrees.jpg",
+  "sweet-morning-tea": "/images/catering/sweet-morning-tea.webp",
   "breakfast-pastry": "/images/catering/croissant-flatlay.jpg",
-  "grand-grazing": "/images/catering/buffet.jpg",
-  "celebration-feast": "/images/catering/grand-entremets.jpg",
+  "grand-grazing": "/images/catering/grand-grazing.webp",
+  "celebration-feast": "/images/catering/celebration-feast.webp",
 };
 
 /** "Wraps - Chicken & Dill" → "Chicken & Dill Wrap", "Toastie - Ham Cheese" → "Ham Cheese Toastie". */
