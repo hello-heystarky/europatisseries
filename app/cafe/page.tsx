@@ -82,7 +82,7 @@ export default function CafePage() {
         </div>
       </section>
 
-      <Split img="/images/hero/artisan-cakes.jpg" alt="Cakes and pastries at the counter" eyebrow="The experience" title="Stay a while">
+      <Split img="/images/hero/cafe-breakfast.webp" alt="A flat white, a butter croissant and a slice of berry cheesecake" eyebrow="The experience" title="Stay a while">
         <p>
           Pull up a chair for a warm croissant straight from the oven, a slice of L&apos;Opéra and a coffee made just how
           you like it. Everything on the counter is baked in-house from premium Australian flour and French butter — the

@@ -18,7 +18,7 @@ export function OrderBanner() {
   return (
     <section className="relative flex h-[560px] flex-col items-center justify-end overflow-hidden text-center text-white md:h-[640px]">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/hero/croissant.jpg" alt="Croissants fresh from the oven" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+      <img src="/images/hero/order-online.webp" alt="A Euro takeaway bag with croissants, a coffee and a slice of berry cheesecake" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
       <div aria-hidden="true" className="absolute inset-0 bg-[rgba(5,9,48,0.36)]" />
       <div className="relative flex max-w-[760px] flex-col items-center gap-[18px] px-6 pb-24 md:pb-28">
         <p className="euro-eyebrow">Pickup &amp; delivery</p>
