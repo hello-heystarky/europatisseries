@@ -9,7 +9,7 @@ const SLIDES = [
   { name: "Le Croissant", img: "/images/hero/croissant-trio.webp", alt: "Butter, almond and chocolate hazelnut croissants on pastel blue", tab: "viennoiserie" },
   { name: "Éclairs", img: "/images/hero/eclairs-arrangement.webp", alt: "Coconut and chocolate éclairs on pastel blue", tab: "cakes" },
     { name: "Baguettes", img: "/images/hero/baguettes.webp", alt: "Baguette sandwiches with egg, tomato, ham and cornichons", tab: "baguettes" },
-  { name: "Grab & Go", img: "/images/hero/grab-go.webp", alt: "Takeaway pastries, sandwiches, quiche and cakes in Euro packaging", tab: "pies" },
+  { name: "Grab & Go", img: "/images/hero/grab-go.webp", alt: "Takeaway pastries, sandwiches, quiche and cakes in Euro packaging", href: "/pre-order" },
 ];
 
 const SWIPE_PX = 40;
@@ -72,8 +72,8 @@ export function Hero() {
           {SLIDES.map((s, i) => (
             <a
               key={s.name}
-              href="#shop"
-              onClick={() => selectShopTab(s.tab)}
+              href={s.href ?? "#shop"}
+              onClick={() => s.tab && selectShopTab(s.tab)}
               onMouseEnter={() => {
                 setSlide(i);
                 setHold(true);
@@ -88,8 +88,8 @@ export function Hero() {
           ))}
         </nav>
         <a
-          href="#shop"
-          onClick={() => selectShopTab(current.tab)}
+          href={current.href ?? "#shop"}
+          onClick={() => current.tab && selectShopTab(current.tab)}
           className="mt-4 flex h-[46px] items-center border border-white px-[34px] text-[11px] font-medium uppercase tracking-[0.2em] md:hidden"
         >
           Order now
